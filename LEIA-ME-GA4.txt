@@ -1,0 +1,6 @@
+ANTES DE PUBLICAR
+1. No GA4, desligue Cliques de saída nas métricas otimizadas para evitar o envio automático de URLs completas de WhatsApp (com telefone e texto). O evento whatsapp_click substitui essa medição para WhatsApp. Mantenha visualizações e rolagens. Revise também a configuração de histórico de páginas, desative se desnecessária.
+2. O responsável pela empresa deve revisar a política: identificação do controlador, retenção real de dados, fornecedores, transferências internacionais, bases legais e contato. Não é certificação LGPD.
+3. Extraia na raiz do projeto. Teste aceitar, recusar e revogar, usando DevTools Network e Application; não deve haver requisições GA antes do aceite ou após recusa. Teste navegação e galeria.
+4. Publique e valide no relatório Tempo real do GA4. Não marque whatsapp_click como venda; é intenção de contato.
+5. Refaça PageSpeed com consentimento aceito e recusado; pontuação não garantida.
