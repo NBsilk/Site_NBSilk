@@ -328,8 +328,8 @@ h2 em {
 
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
 }
 
 .service-card {
@@ -1107,6 +1107,40 @@ img {
 .floating-whatsapp {
   right: max(16px, env(safe-area-inset-right));
   bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+/* ======================================== */
+/* RESPONSIVIDADE DA SEÇÃO DE SERVIÇOS      */
+/* ======================================== */
+
+/* Desktop: ajuste do espaço interno */
+.service-card {
+  padding: 32px 22px;
+  min-width: 0;
+}
+
+.service-card h3 {
+  font-size: 25px;
+  overflow-wrap: break-word;
+}
+
+/* Tablets e notebooks menores */
+@media (max-width: 1200px) {
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    min-height: 0;
+    padding: 26px 22px;
+  }
 }
 
 @media (max-width:480px) {
