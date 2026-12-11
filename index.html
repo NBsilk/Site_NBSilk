@@ -58,7 +58,12 @@
   <!-- DADOS ESTRUTURADOS - SCHEMA.ORG      -->
   <!-- ==================================== -->
 
-  <script type="application/ld+json">
+  
+<!-- ==================================== -->
+<!-- DADOS ESTRUTURADOS - SCHEMA.ORG       -->
+<!-- ==================================== -->
+
+<script type="application/ld+json">
 {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -67,16 +72,84 @@
     "alternateName": "NBsilk",
     "url": "https://nbsilk.com.br/",
     "logo": "https://nbsilk.com.br/NBsilk%20logo.png",
-    "description": "Empresa especializada em estamparia Silk Screen, DTF e personalização de estampas.",
+    "description": "Estamparia especializada em Silk Screen (serigrafia), com soluções em DTF, personalização de camisetas e terceirização de estampagem em São Paulo. Pedidos a partir de 10 peças.",
     "slogan": "Sua ideia. Nossa impressão.",
+
+    "email": "nbsillk@gmail.com",
+    "telephone": "+5511994504833",
+
+    "areaServed": {
+        "@type": "City",
+        "name": "São Paulo",
+        "containedInPlace": {
+            "@type": "State",
+            "name": "São Paulo",
+            "containedInPlace": {
+                "@type": "Country",
+                "name": "Brasil"
+            }
+        }
+    },
+
+    "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+5511994504833",
+        "email": "nbsillk@gmail.com",
+        "contactType": "sales",
+        "availableLanguage": "pt-BR",
+        "areaServed": "São Paulo"
+    },
+
     "knowsAbout": [
         "Silk Screen",
+        "Serigrafia",
         "DTF",
-        "Estamparia",
-        "Personalização de estampas"
-    ]
+        "Estamparia têxtil",
+        "Camisetas personalizadas",
+        "Terceirização de estampagem"
+    ],
+
+    "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de estamparia",
+        "itemListElement": [
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Silk Screen e Serigrafia",
+                    "description": "Serviços de estampagem para empresas, marcas, confecções e projetos personalizados."
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Estamparia DTF",
+                    "description": "Soluções em estampagem DTF para projetos personalizados."
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Camisetas personalizadas",
+                    "description": "Personalização de camisetas para empresas, eventos e projetos pessoais, com pedidos a partir de 10 peças."
+                }
+            },
+            {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Service",
+                    "name": "Terceirização de estamparia",
+                    "description": "Serviços de estampagem para confecções, marcas de roupas e parceiros comerciais."
+                }
+            }
+        ]
+    }
 }
 </script>
+
 
   <!-- Consentimento e métricas opcionais -->
   <link rel="stylesheet" href="/cookies.css">
